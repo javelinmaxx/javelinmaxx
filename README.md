@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @javelinmaxx / Joulez
 - 👀 I’m interested in Music and AI
 - 🌱 I’m currently learning Electronic Science and Technology at XJTLU
-- 💞️ I’m looking to collaborate on automatic equalization
+- 💞️ I’m looking to collaborate on music effects and effects circuit designs
 - 📫 How to reach me: 3329043734@qq.com
 
 <!---
